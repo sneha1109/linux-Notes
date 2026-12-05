@@ -40,6 +40,7 @@ A process is an instance of a running program. Linux provides multiple utilities
 - `systemctl start service-name` – Start a daemon/service
 - `systemctl stop service-name` – Stop a daemon/service
 - `systemctl enable service-name` – Enable a service at startup
+- `systemctl --failed` - Check failed services
 
 ## Viewing Process Details
 ### Using `ps`
